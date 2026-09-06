@@ -1,0 +1,348 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+/* ————————————————————————————————————————————————
+   Editorial palette · black walnut / espresso / ivory / aged brass
+   ———————————————————————————————————————————————— */
+@theme {
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, "SFMono-Regular", monospace;
+  --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+
+  /* grounds */
+  --color-ink: #0b0907;        /* page — warm near-black */
+  --color-ink-2: #0e0c09;      /* slightly raised */
+  --color-espresso: #14100b;   /* panels */
+  --color-walnut: #1a1510;     /* cards */
+  --color-umber: #221b12;      /* card hover */
+
+  /* type */
+  --color-ivory: #eae2ce;      /* primary text */
+  --color-parchment: #d5cab2;  /* bright secondary / italics */
+  --color-stone: #a1957d;      /* body secondary */
+  --color-taupe: #7a7060;      /* muted */
+  --color-faint: #544c3d;      /* faintest readable */
+
+  /* brass */
+  --color-brass: #ab9259;      /* antique muted gold */
+  --color-brass-2: #ccb27c;    /* hover / brighter brass */
+  --color-brass-deep: #6b5a37; /* strong hairline */
+
+  /* lines */
+  --color-line: #251f17;       /* resting hairline */
+  --color-line-2: #3b3222;     /* hover hairline */
+
+  /* auxiliary, desaturated */
+  --color-olive: #8c8563;      /* experimental */
+  --color-clay: #a08a76;       /* in-progress */
+}
+
+/* shadcn token values — the site is permanently dark, warm */
+:root {
+  --radius: 0.25rem;
+  --background: #0b0907;
+  --foreground: #eae2ce;
+  --card: #14100b;
+  --card-foreground: #eae2ce;
+  --popover: #14100b;
+  --popover-foreground: #eae2ce;
+  --primary: #ab9259;
+  --primary-foreground: #0b0907;
+  --secondary: #1a1510;
+  --secondary-foreground: #eae2ce;
+  --muted: #1a1510;
+  --muted-foreground: #a1957d;
+  --accent: #221b12;
+  --accent-foreground: #eae2ce;
+  --destructive: #a35a4a;
+  --border: rgba(234, 226, 206, 0.07);
+  --input: rgba(234, 226, 206, 0.1);
+  --ring: #ab9259;
+  --chart-1: #ab9259;
+  --chart-2: #8c8563;
+  --chart-3: #a1957d;
+  --chart-4: #6b5a37;
+  --chart-5: #d5cab2;
+  --sidebar: #14100b;
+  --sidebar-foreground: #eae2ce;
+  --sidebar-primary: #ab9259;
+  --sidebar-primary-foreground: #0b0907;
+  --sidebar-accent: #221b12;
+  --sidebar-accent-foreground: #eae2ce;
+  --sidebar-border: rgba(234, 226, 206, 0.07);
+  --sidebar-ring: #ab9259;
+}
+
+/* dark mirrors root — single warm theme */
+.dark {
+  --background: #0b0907;
+  --foreground: #eae2ce;
+  --card: #14100b;
+  --card-foreground: #eae2ce;
+  --popover: #14100b;
+  --popover-foreground: #eae2ce;
+  --primary: #ab9259;
+  --primary-foreground: #0b0907;
+  --secondary: #1a1510;
+  --secondary-foreground: #eae2ce;
+  --muted: #1a1510;
+  --muted-foreground: #a1957d;
+  --accent: #221b12;
+  --accent-foreground: #eae2ce;
+  --destructive: #a35a4a;
+  --border: rgba(234, 226, 206, 0.07);
+  --input: rgba(234, 226, 206, 0.1);
+  --ring: #ab9259;
+  --sidebar: #14100b;
+  --sidebar-foreground: #eae2ce;
+  --sidebar-primary: #ab9259;
+  --sidebar-primary-foreground: #0b0907;
+  --sidebar-accent: #221b12;
+  --sidebar-accent-foreground: #eae2ce;
+  --sidebar-border: rgba(234, 226, 206, 0.07);
+  --sidebar-ring: #ab9259;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: #2b241b #0b0907;
+  }
+
+  body {
+    @apply bg-ink text-ivory font-sans antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+
+  /* film grain over everything — the quiet, physical layer */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 70;
+    pointer-events: none;
+    opacity: 0.032;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  ::selection {
+    background: #ab9259;
+    color: #0b0907;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b0907;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2b241b;
+    border: 2px solid #0b0907;
+    border-radius: 8px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #453a29;
+  }
+
+  section[id] {
+    scroll-margin-top: 4.5rem;
+  }
+
+  :focus-visible {
+    outline: 1px solid #ab9259;
+    outline-offset: 3px;
+    border-radius: 1px;
+  }
+
+  @media (min-width: 1024px) {
+    html.custom-cursor,
+    html.custom-cursor * {
+      cursor: none !important;
+    }
+  }
+}
+
+/* ————————————————————————————————————————————————
+   Typographic micro-utilities
+   ———————————————————————————————————————————————— */
+@utility label-caps {
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+}
+
+@utility label-caps-sm {
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 0.5625rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+@utility container-editorial {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 76rem;
+  padding-inline: 1.5rem;
+  @media (min-width: 640px) {
+    padding-inline: 2.5rem;
+  }
+  @media (min-width: 1024px) {
+    padding-inline: 3rem;
+  }
+}
+
+/* ————————————————————————————————————————————————
+   Keyframes — slow, restrained, premium
+   ———————————————————————————————————————————————— */
+@keyframes breathe {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(0.8);
+  }
+}
+
+@keyframes kenburns {
+  from {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.1) translate3d(0, -1.5%, 0);
+  }
+}
+
+@keyframes scroll-cue {
+  0% {
+    transform: translateY(-110%);
+  }
+  55% {
+    transform: translateY(110%);
+  }
+  100% {
+    transform: translateY(110%);
+  }
+}
+
+@keyframes hairline-sweep {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes slow-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@utility animate-breathe {
+  animation: breathe 3.4s ease-in-out infinite;
+}
+
+@utility animate-kenburns {
+  animation: kenburns 44s ease-in-out infinite alternate;
+}
+
+@utility animate-slow-float {
+  animation: slow-float 9s ease-in-out infinite;
+}
+
+@utility scroll-cue-line {
+  position: relative;
+  overflow: hidden;
+  &::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    top: 0;
+    height: 100%;
+    background: linear-gradient(to bottom, transparent, #ab9259, transparent);
+    animation: scroll-cue 2.6s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+  }
+}
+
+@utility hairline-sweep {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(171, 146, 89, 0.55) 50%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: hairline-sweep 8s linear infinite;
+}
+
+/* ————————————————————————————————————————————————
+   Reduced motion — strip the non-essential, keep the content
+   ———————————————————————————————————————————————— */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
