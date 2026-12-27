@@ -37,7 +37,7 @@ export function Hero() {
         <div className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-ink to-transparent" />
       </div>
 
-      <div className="container-editorial relative z-10 flex flex-1 flex-col items-center justify-center pb-32 pt-36 text-center">
+      <div className="container-editorial relative z-10 flex flex-1 flex-col items-center justify-center pb-24 pt-28 text-center sm:pb-32 sm:pt-36 [@media(max-height:500px)]:pb-16 [@media(max-height:500px)]:pt-24">
         {/* eyebrow */}
         <motion.div {...ENTER(0.15)} className="flex items-center gap-4">
           <span aria-hidden className="h-px w-8 bg-brass/50" />
@@ -53,7 +53,7 @@ export function Hero() {
           aria-label={SITE.name}
         >
           <span className="sr-only">{SITE.name}</span>
-          <span aria-hidden className="block text-[clamp(4rem,16vw,11rem)]">
+          <span aria-hidden className="block text-[clamp(2.75rem,16vw,11rem)]">
             {letters.map((letter, i) => (
               <span key={i} className="-mb-[0.1em] inline-block overflow-hidden pb-[0.1em] align-bottom">
                 <motion.span
@@ -72,7 +72,7 @@ export function Hero() {
         {/* alias */}
         <motion.p
           {...ENTER(0.85)}
-          className="mt-4 font-display text-[clamp(1.35rem,3.6vw,2.1rem)] font-light italic tracking-[0.14em] text-brass"
+          className="mt-4 font-display text-[clamp(1.15rem,5vw,2.1rem)] font-light italic tracking-[0.1em] text-brass sm:tracking-[0.14em]"
         >
           Cypher Ghost
         </motion.p>
@@ -114,14 +114,14 @@ export function Hero() {
         {/* actions */}
         <motion.div
           {...ENTER(1.58)}
-          className="mt-12 flex flex-col items-center gap-4 sm:flex-row"
+          className="mt-10 flex w-full max-w-xs flex-col items-stretch gap-4 sm:mt-12 sm:w-auto sm:max-w-none sm:flex-row sm:items-center"
         >
-          <Magnetic>
+          <Magnetic className="w-full sm:w-auto">
             <ButtonLink href="#projects" variant="outline" className="w-full sm:w-auto">
               Explore Projects
             </ButtonLink>
           </Magnetic>
-          <Magnetic>
+          <Magnetic className="w-full sm:w-auto">
             <ButtonLink href="#about" variant="ghost" className="w-full sm:w-auto">
               About Me
             </ButtonLink>
@@ -135,7 +135,7 @@ export function Hero() {
         animate={{ opacity: 1 }}
         transition={{ delay: 2, duration: 1.2 }}
         aria-hidden
-        className="absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-3"
+        className="absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-3 [@media(max-height:640px)]:hidden"
       >
         <span className="label-caps-sm text-faint">Scroll</span>
         <span className="scroll-cue-line block h-12 w-px bg-line-2" />

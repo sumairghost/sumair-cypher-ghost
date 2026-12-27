@@ -8,7 +8,7 @@ export function CurrentlyBuilding() {
     <section
       id="building"
       aria-label="Currently building"
-      className="relative border-y border-line/60 bg-ink-2 py-24 md:py-36"
+      className="relative border-y border-line/60 bg-ink-2 py-16 md:py-36"
     >
       <div className="container-editorial">
         <SectionHeader
@@ -18,12 +18,12 @@ export function CurrentlyBuilding() {
           sub="The work on the desk right now — each piece evolving at its own pace."
         />
 
-        <Stagger className="mt-16 grid gap-5 sm:grid-cols-2 xl:grid-cols-4" amount={0.1}>
+        <Stagger className="mt-10 grid gap-5 md:mt-16 sm:grid-cols-2 xl:grid-cols-4" amount={0.1}>
           {BUILDING.items.map((item) => (
             <StaggerItem key={item.title} y={26}>
               <div
                 data-cursor="hover"
-                className="group flex h-full flex-col rounded-[4px] border border-line bg-espresso p-6 transition-all duration-500 hover:-translate-y-1 hover:border-line-2 hover:bg-walnut md:p-7"
+                className="group flex h-full flex-col rounded-[4px] border border-line bg-espresso p-5 transition-all sm:p-6 duration-500 hover:-translate-y-1 hover:border-line-2 hover:bg-walnut md:p-7"
               >
                 <StatusBadge status={item.status} />
                 <h3 className="mt-7 font-display text-[1.45rem] font-medium leading-snug text-ivory transition-colors duration-500 group-hover:text-parchment">

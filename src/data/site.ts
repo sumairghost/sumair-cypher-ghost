@@ -65,7 +65,6 @@ export const NAV_LINKS: NavLink[] = [
   { label: "About", href: "#about" },
   { label: "Labs", href: "#labs" },
   { label: "Projects", href: "#projects" },
-  { label: "Archive", href: "#archive" },
   { label: "Connect", href: "#connect" },
 ];
 
@@ -182,13 +181,12 @@ export const PHYSICAL_LAB = {
     "Mobility and movement control",
   ],
   flow: ["Training", "Progress", "PRs", "Skills", "Experiments", "Logs"],
-  planned: [
-    "Training logs",
-    "Skill progression",
-    "PR archive",
-    "Statistics",
-    "Progress timeline",
-    "Photos & videos",
+  prsTitle: "Personal records",
+  prs: [
+    { label: "Freestanding handstand push-ups", value: "12" },
+    { label: "Weighted dips", value: "+20 kg × 25" },
+    { label: "Weighted pull-ups", value: "+20 kg × 15" },
+    { label: "Bodyweight dips", value: "60" },
   ],
   status: "ACTIVE" as LabStatus,
 };

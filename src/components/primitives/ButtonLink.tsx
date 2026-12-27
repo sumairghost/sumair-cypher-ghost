@@ -4,7 +4,7 @@ import { Magnetic } from "@/components/motion/Magnetic";
 type Variant = "outline" | "ghost" | "solid" | "disabled";
 
 const BASE =
-  "inline-flex select-none items-center justify-center gap-3 rounded-[3px] px-7 py-3.5 label-caps transition-all duration-500 ease-out";
+  "inline-flex min-h-12 select-none items-center justify-center gap-3 rounded-[3px] px-6 py-3.5 text-center label-caps transition-all duration-500 ease-out sm:px-7";
 
 const VARIANTS: Record<Variant, string> = {
   outline:

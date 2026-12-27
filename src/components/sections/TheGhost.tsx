@@ -5,7 +5,7 @@ import { Ornament } from "@/components/primitives/Ornament";
 
 export function TheGhost() {
   return (
-    <section id="ghost" aria-label="The Ghost" className="relative overflow-hidden py-28 md:py-44">
+    <section id="ghost" aria-label="The Ghost" className="relative overflow-hidden py-20 md:py-44">
       {/* faint brass falloff behind the words */}
       <div aria-hidden className="absolute inset-0">
         <Image
@@ -42,8 +42,8 @@ export function TheGhost() {
                 <p
                   className={
                     i === 0
-                      ? "font-display text-3xl font-light leading-snug text-ivory md:text-[2.4rem]"
-                      : "font-display text-3xl font-light italic leading-snug text-parchment md:text-[2.4rem]"
+                      ? "font-display text-[1.65rem] font-light leading-snug text-ivory sm:text-3xl md:text-[2.4rem]"
+                      : "font-display text-[1.65rem] font-light italic leading-snug text-parchment sm:text-3xl md:text-[2.4rem]"
                   }
                 >
                   {line}

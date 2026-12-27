@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Manrope, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import { SmoothScroll } from "@/components/motion/SmoothScroll";
-import { CustomCursor } from "@/components/motion/CustomCursor";
 import { SITE } from "@/data/site";
 
 const cormorant = Cormorant_Garamond({
@@ -70,6 +69,7 @@ export const viewport: Viewport = {
   colorScheme: "dark",
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({
@@ -85,7 +85,6 @@ export default function RootLayout({
     >
       <body className="bg-ink font-sans text-ivory antialiased">
         <SmoothScroll>{children}</SmoothScroll>
-        <CustomCursor />
       </body>
     </html>
   );

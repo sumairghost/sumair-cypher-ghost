@@ -10,7 +10,7 @@ export function Approach() {
   const reduce = useReducedMotion();
 
   return (
-    <section id="approach" aria-label="My approach" className="relative py-28 md:py-44">
+    <section id="approach" aria-label="My approach" className="relative py-20 md:py-44">
       <div className="container-editorial">
         <div className="mx-auto max-w-4xl text-center">
           <Reveal>
@@ -30,7 +30,7 @@ export function Approach() {
               hidden: {},
               show: { transition: { staggerChildren: reduce ? 0 : 0.12 } },
             }}
-            className="mt-14 flex flex-wrap items-center justify-center gap-x-5 gap-y-6 md:gap-x-8"
+            className="mt-10 flex flex-wrap items-center justify-center md:mt-14 gap-x-5 gap-y-6 md:gap-x-8"
           >
             {APPROACH.sequence.map((word, i) => (
               <span key={word} className="flex items-center gap-5 md:gap-8">
@@ -40,7 +40,7 @@ export function Approach() {
                       hidden: reduce ? { opacity: 0 } : { opacity: 0, y: "60%" },
                       show: { opacity: 1, y: "0%", transition: { duration: 0.9, ease: EASE } },
                     }}
-                    className="inline-block font-display text-[clamp(2rem,6vw,3.9rem)] font-light uppercase leading-none tracking-[0.08em] text-ivory"
+                    className="inline-block font-display text-[clamp(1.6rem,7vw,3.9rem)] font-light uppercase leading-none tracking-[0.08em] text-ivory"
                   >
                     {word}
                   </motion.span>
@@ -56,10 +56,10 @@ export function Approach() {
           </motion.div>
 
           <Reveal delay={0.15}>
-            <Ornament className="mt-16" />
+            <Ornament className="mt-10 md:mt-16" />
           </Reveal>
 
-          <div className="mx-auto mt-14 max-w-2xl space-y-7">
+          <div className="mx-auto mt-10 max-w-2xl space-y-7 md:mt-14">
             {APPROACH.statements.map((statement, i) => (
               <Reveal key={statement} delay={0.1 + i * 0.1}>
                 <p

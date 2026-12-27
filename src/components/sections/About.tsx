@@ -5,8 +5,8 @@ import { HeadingReveal } from "@/components/motion/HeadingReveal";
 
 export function About() {
   return (
-    <section id="about" className="relative py-28 md:py-40">
-      <div className="container-editorial grid items-start gap-14 lg:grid-cols-[1.12fr_0.88fr] lg:gap-24">
+    <section id="about" className="relative py-20 md:py-40">
+      <div className="container-editorial grid items-start gap-10 lg:grid-cols-[1.12fr_0.88fr] lg:gap-24">
         <div>
           <Reveal>
             <div className="flex items-center gap-4">
@@ -52,20 +52,20 @@ export function About() {
               sizes="(min-width: 1024px) 480px, 100vw"
               className="object-cover opacity-[0.14] transition-opacity duration-700 group-hover:opacity-[0.2]"
             />
-            <div className="relative p-8 md:p-11">
+            <div className="relative p-6 sm:p-8 md:p-11">
               <div className="flex items-center justify-between">
                 <span className="label-caps-sm text-brass">Identity</span>
                 <span aria-hidden className="size-1.5 rotate-45 border border-brass/50 bg-brass/10" />
               </div>
 
-              <p className="mt-9 font-display text-[2.6rem] font-medium leading-none tracking-[0.1em] text-ivory">
+              <p className="mt-9 font-display text-[clamp(2rem,9vw,2.6rem)] font-medium leading-none tracking-[0.08em] text-ivory sm:tracking-[0.1em]">
                 {ABOUT.identity.name}
               </p>
               <p className="label-caps mt-3 text-taupe">{ABOUT.identity.alias}</p>
 
               <div className="my-9 h-px bg-line" />
 
-              <ul className="grid grid-cols-2 gap-x-6 gap-y-4">
+              <ul className="grid grid-cols-1 gap-x-6 gap-y-4 min-[420px]:grid-cols-2">
                 {ABOUT.identity.roles.map((role) => (
                   <li key={role} className="flex items-center gap-3 text-sm text-parchment">
                     <span aria-hidden className="size-1 rotate-45 bg-brass/70" />
@@ -74,7 +74,7 @@ export function About() {
                 ))}
               </ul>
 
-              <div className="mt-11 flex items-center justify-between border-t border-line pt-5">
+              <div className="mt-11 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-line pt-5">
                 <span className="label-caps-sm text-faint">Personal Hub</span>
                 <span className="label-caps-sm text-faint">Vol. 01</span>
               </div>

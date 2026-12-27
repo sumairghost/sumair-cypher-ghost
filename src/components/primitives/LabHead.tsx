@@ -27,7 +27,7 @@ export function LabHead({ index, kicker, title, right }: LabHeadProps) {
         <HeadingReveal
           as="h2"
           text={title}
-          className="font-display text-4xl font-medium leading-[1.02] tracking-[0.02em] text-ivory sm:text-5xl"
+          className="font-display text-[2.1rem] font-medium leading-[1.02] tracking-[0.02em] text-ivory sm:text-5xl"
         />
         {right}
       </div>

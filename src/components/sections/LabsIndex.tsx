@@ -13,7 +13,7 @@ function LabCard({ lab, wide = false }: { lab: Lab; wide?: boolean }) {
         href={lab.href}
         data-cursor="hover"
         aria-label={`${lab.name} — status ${lab.status}`}
-        className="group relative flex h-full flex-col overflow-hidden rounded-[4px] border border-line bg-espresso p-6 transition-all duration-500 hover:-translate-y-1 hover:border-line-2 hover:bg-walnut md:p-8"
+        className="group relative flex h-full flex-col overflow-hidden rounded-[4px] border border-line bg-espresso p-5 transition-all sm:p-6 duration-500 hover:-translate-y-1 hover:border-line-2 hover:bg-walnut md:p-8"
       >
         {/* quiet brass corner tick on hover */}
         <span
@@ -25,7 +25,7 @@ function LabCard({ lab, wide = false }: { lab: Lab; wide?: boolean }) {
           <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
             <div>
               <div className="flex items-center gap-6">
-                <span className="font-mono text-xs tracking-[0.3em] text-brass/80 transition-colors duration-500 group-hover:text-brass">
+                <span className="font-mono text-xs tracking-[0.22em] text-brass/80 transition-colors duration-500 group-hover:text-brass">
                   {lab.index}
                 </span>
                 <span aria-hidden className="h-px w-10 bg-line-2" />
@@ -51,7 +51,7 @@ function LabCard({ lab, wide = false }: { lab: Lab; wide?: boolean }) {
         ) : (
           <>
             <div className="flex items-start justify-between gap-6">
-              <span className="font-mono text-xs tracking-[0.3em] text-brass/80 transition-colors duration-500 group-hover:text-brass">
+              <span className="font-mono text-xs tracking-[0.22em] text-brass/80 transition-colors duration-500 group-hover:text-brass">
                 {lab.index}
               </span>
               <StatusBadge status={lab.status} />
@@ -78,7 +78,7 @@ function LabCard({ lab, wide = false }: { lab: Lab; wide?: boolean }) {
 
 export function LabsIndex() {
   return (
-    <section id="labs" className="relative py-28 md:py-40">
+    <section id="labs" className="relative py-20 md:py-40">
       <div className="container-editorial">
         <SectionHeader
           index="02"
@@ -87,7 +87,7 @@ export function LabsIndex() {
           sub="The map of my interests — every project, experiment and discipline lives in one of these seven rooms."
         />
 
-        <Stagger className="mt-16 grid gap-5 md:grid-cols-2 lg:grid-cols-3" amount={0.08}>
+        <Stagger className="mt-10 grid gap-5 md:mt-16 md:grid-cols-2 lg:grid-cols-3" amount={0.08}>
           {LABS.slice(0, 6).map((lab) => (
             <LabCard key={lab.id} lab={lab} />
           ))}

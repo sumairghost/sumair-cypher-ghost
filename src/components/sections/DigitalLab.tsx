@@ -7,14 +7,14 @@ export function DigitalLab() {
   return (
     <section
       id="digital-lab"
-      className="relative border-y border-line/60 bg-ink-2 py-24 md:py-36"
+      className="relative border-y border-line/60 bg-ink-2 py-16 md:py-36"
     >
-      <div className="container-editorial grid items-start gap-14 lg:grid-cols-2 lg:gap-24">
+      <div className="container-editorial grid items-start gap-10 lg:grid-cols-2 lg:gap-24">
         {/* areas panel — sits left for rhythm */}
         <Reveal delay={0.18} y={32} className="lg:order-1">
           <div
             data-cursor="hover"
-            className="relative overflow-hidden rounded-[4px] border border-line bg-espresso p-7 transition-colors duration-700 hover:border-line-2 md:p-9"
+            className="relative overflow-hidden rounded-[4px] border border-line bg-espresso p-6 transition-colors duration-700 hover:border-line-2 sm:p-7 md:p-9"
           >
             <div className="flex items-center justify-between">
               <span className="label-caps-sm text-brass">{DIGITAL_LAB.areasTitle}</span>
@@ -24,7 +24,7 @@ export function DigitalLab() {
               {DIGITAL_LAB.areas.map((area) => (
                 <span
                   key={area}
-                  className="rounded-[3px] border border-line bg-ink-2 px-4 py-2.5 text-[13px] text-parchment transition-all duration-500 hover:-translate-y-0.5 hover:border-brass/40 hover:text-ivory"
+                  className="inline-flex min-h-10 items-center rounded-[3px] border border-line bg-ink-2 px-4 py-2.5 text-[13px] text-parchment transition-all duration-500 hover:-translate-y-0.5 hover:border-brass/40 hover:text-ivory"
                 >
                   {area}
                 </span>

@@ -12,7 +12,7 @@ const ICONS = {
 
 export function Connect() {
   return (
-    <section id="connect" className="relative py-28 md:py-44">
+    <section id="connect" className="relative py-20 md:py-44">
       {/* faint brass light rising from below */}
       <div
         aria-hidden
@@ -32,7 +32,7 @@ export function Connect() {
           <HeadingReveal
             as="h2"
             text="Find my work"
-            className="mt-9 font-display text-5xl font-medium leading-none tracking-[0.02em] text-ivory md:text-6xl"
+            className="mt-9 font-display text-[2.6rem] font-medium sm:text-5xl leading-none tracking-[0.02em] text-ivory md:text-6xl"
           />
 
           <Reveal delay={0.2}>
@@ -42,7 +42,7 @@ export function Connect() {
           </Reveal>
         </div>
 
-        <div className="mx-auto mt-16 max-w-3xl">
+        <div className="mx-auto mt-10 max-w-3xl md:mt-16">
           {CONNECT.links.map((link, i) => {
             const Icon = ICONS[link.kind];
             return (
@@ -58,7 +58,7 @@ export function Connect() {
                       : `Email ${link.handle}`
                   }
                   data-cursor="hover"
-                  className="group relative flex items-center gap-5 overflow-hidden border-t border-line py-7 transition-colors duration-500 last:border-b hover:border-line-2 sm:gap-8 md:py-9"
+                  className="group relative flex min-h-[4.5rem] items-center gap-4 overflow-hidden border-t border-line py-6 sm:gap-8 md:py-9 transition-colors duration-500 last:border-b hover:border-line-2"
                 >
                   {/* hover wash */}
                   <span
@@ -74,7 +74,7 @@ export function Connect() {
                     <span className="label-caps-sm block text-taupe transition-colors duration-500 group-hover:text-brass">
                       {link.platform}
                     </span>
-                    <span className="mt-1.5 block truncate font-display text-xl font-medium text-ivory transition-transform duration-500 group-hover:translate-x-1.5 sm:text-2xl md:text-[1.7rem]">
+                    <span className="mt-1.5 block break-all font-display text-[1.05rem] font-medium leading-snug text-ivory transition-transform duration-500 group-hover:translate-x-1.5 min-[420px]:text-xl sm:break-normal sm:text-2xl md:text-[1.7rem]">
                       {link.handle}
                     </span>
                   </span>

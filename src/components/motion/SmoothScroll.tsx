@@ -21,7 +21,7 @@ export function SmoothScroll({ children }: { children: ReactNode }) {
         lerp: 0.09,
         wheelMultiplier: 0.95,
         touchMultiplier: 1.35,
-        anchors: { offset: -72, duration: 1.3 },
+        anchors: { offset: -68, duration: 1.3 },
       }}
     >
       {children}

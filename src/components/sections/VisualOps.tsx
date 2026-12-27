@@ -7,9 +7,9 @@ export function VisualOps() {
   return (
     <section
       id="visual-ops"
-      className="relative border-y border-line/60 bg-ink-2 py-24 md:py-36"
+      className="relative border-y border-line/60 bg-ink-2 py-16 md:py-36"
     >
-      <div className="container-editorial grid items-start gap-14 lg:grid-cols-2 lg:gap-24">
+      <div className="container-editorial grid items-start gap-10 lg:grid-cols-2 lg:gap-24">
         <div>
           <LabHead
             index={VISUAL_OPS.index}
@@ -36,7 +36,7 @@ export function VisualOps() {
         <Reveal delay={0.18} y={32}>
           <div
             data-cursor="hover"
-            className="relative overflow-hidden rounded-[4px] border border-line bg-espresso p-7 transition-colors duration-700 hover:border-line-2 md:p-9"
+            className="relative overflow-hidden rounded-[4px] border border-line bg-espresso p-6 transition-colors duration-700 hover:border-line-2 sm:p-7 md:p-9"
           >
             <div className="flex items-center justify-between">
               <span className="label-caps-sm text-brass">{VISUAL_OPS.areasTitle}</span>
@@ -45,7 +45,7 @@ export function VisualOps() {
             <ul className="mt-4 divide-y divide-line">
               {VISUAL_OPS.areas.map((area, i) => (
                 <li key={area} className="group/row flex items-baseline gap-5 py-4">
-                  <span className="font-mono text-[10px] tracking-[0.25em] text-faint">
+                  <span className="font-mono text-[11px] tracking-[0.18em] text-faint">
                     0{i + 1}
                   </span>
                   <span className="text-[15px] text-parchment transition-transform duration-500 group-hover/row:translate-x-1.5">

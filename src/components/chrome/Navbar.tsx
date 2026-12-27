@@ -72,7 +72,7 @@ export function Navbar() {
       e.preventDefault();
       setOpen(false);
       if (lenis) {
-        lenis.scrollTo(href, { offset: -64, duration: 1.35 });
+        lenis.scrollTo(href, { offset: -68, duration: 1.35 });
       } else {
         document.getElementById(href.slice(1))?.scrollIntoView({ behavior: "smooth" });
       }
@@ -95,9 +95,9 @@ export function Navbar() {
             href="#home"
             onClick={go("#home")}
             aria-label="Sumair — Cypher Ghost, back to top"
-            className="group flex items-baseline gap-3"
+            className="group flex min-h-11 items-center gap-3"
           >
-            <span className="font-display text-[1.35rem] font-semibold leading-none tracking-[0.24em] text-ivory">
+            <span className="font-display text-xl font-semibold leading-none tracking-[0.18em] text-ivory sm:text-[1.35rem] sm:tracking-[0.24em]">
               SUMAIR
             </span>
             <span className="label-caps-sm hidden text-taupe transition-colors duration-500 group-hover:text-brass sm:block">
@@ -105,7 +105,7 @@ export function Navbar() {
             </span>
           </a>
 
-          <nav className="hidden items-center gap-7 lg:gap-9 md:flex" aria-label="Primary">
+          <nav className="hidden items-center gap-5 lg:gap-9 md:flex" aria-label="Primary">
             {NAV_LINKS.map((link) => {
               const id = link.href.slice(1);
               const isActive = active === id;
@@ -116,7 +116,7 @@ export function Navbar() {
                   onClick={go(link.href)}
                   aria-current={isActive ? "true" : undefined}
                   className={cn(
-                    "group relative py-2 label-caps-sm transition-colors duration-500",
+                    "group relative py-3 label-caps-sm transition-colors duration-500",
                     isActive ? "text-brass" : "text-stone hover:text-ivory"
                   )}
                 >
@@ -174,7 +174,7 @@ export function Navbar() {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.45, ease: "easeOut" }}
           >
-            <div className="container-editorial flex flex-1 flex-col justify-center pt-16">
+            <div className="container-editorial flex flex-1 flex-col justify-center overflow-y-auto pb-8 pt-20">
               {NAV_LINKS.map((link, i) => (
                 <motion.div
                   key={link.href}
@@ -187,12 +187,12 @@ export function Navbar() {
                   <a
                     href={link.href}
                     onClick={go(link.href)}
-                    className="group flex items-baseline gap-5 py-5"
+                    className="group flex min-h-14 items-baseline gap-5 py-4"
                   >
                     <span className="label-caps-sm text-faint transition-colors duration-500 group-hover:text-brass">
                       0{i + 1}
                     </span>
-                    <span className="font-display text-4xl font-medium text-parchment transition-colors duration-500 group-hover:text-brass">
+                    <span className="font-display text-3xl font-medium text-parchment sm:text-4xl transition-colors duration-500 group-hover:text-brass">
                       {link.label}
                     </span>
                   </a>

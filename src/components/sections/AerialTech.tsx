@@ -6,8 +6,8 @@ import { StatusBadge } from "@/components/primitives/StatusBadge";
 
 export function AerialTech() {
   return (
-    <section id="aerial-tech" className="relative py-24 md:py-36">
-      <div className="container-editorial grid items-start gap-14 lg:grid-cols-2 lg:gap-24">
+    <section id="aerial-tech" className="relative py-16 md:py-36">
+      <div className="container-editorial grid items-start gap-10 lg:grid-cols-2 lg:gap-24">
         <div className="lg:order-2">
           <LabHead
             index={AERIAL_TECH.index}
@@ -29,7 +29,7 @@ export function AerialTech() {
         <Reveal delay={0.18} y={32} className="lg:order-1">
           <div
             data-cursor="hover"
-            className="relative overflow-hidden rounded-[4px] border border-dashed border-line-2 bg-espresso/60 p-7 transition-colors duration-700 hover:border-brass/30 md:p-9"
+            className="relative overflow-hidden rounded-[4px] border border-dashed border-line-2 bg-espresso/60 p-6 transition-colors duration-700 hover:border-brass/30 sm:p-7 md:p-9"
           >
             <div className="flex items-center justify-between">
               <span className="label-caps-sm text-taupe">{AERIAL_TECH.archiveTitle}</span>
@@ -41,7 +41,7 @@ export function AerialTech() {
                   key={item}
                   className="group/row flex items-baseline gap-5 border-b border-line/50 py-3.5 last:border-0"
                 >
-                  <span className="font-mono text-[10px] tracking-[0.25em] text-faint">
+                  <span className="font-mono text-[11px] tracking-[0.18em] text-faint">
                     0{i + 1}
                   </span>
                   <span className="text-[15px] text-stone transition-colors duration-500 group-hover/row:text-parchment">

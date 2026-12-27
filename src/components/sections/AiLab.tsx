@@ -21,7 +21,7 @@ export function AiLab() {
   const reduce = useReducedMotion();
 
   return (
-    <section id="ai-lab" className="relative py-24 md:py-36">
+    <section id="ai-lab" className="relative py-16 md:py-36">
       <div className="container-editorial">
         <div className="relative overflow-hidden rounded-[6px] border border-line-2 bg-espresso">
           {/* warm light pooling across the panel */}
@@ -37,7 +37,7 @@ export function AiLab() {
             className="absolute inset-0 bg-gradient-to-br from-espresso/70 via-espresso/40 to-ink/85"
           />
 
-          <div className="relative p-7 md:p-12 lg:p-16">
+          <div className="relative p-6 sm:p-7 md:p-12 lg:p-16">
             <LabHead
               index={AI_LAB.index}
               kicker={AI_LAB.sub}
@@ -45,7 +45,7 @@ export function AiLab() {
               right={<StatusBadge status={AI_LAB.status} />}
             />
 
-            <div className="mt-14 grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
+            <div className="mt-10 grid gap-10 md:mt-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
               <div>
                 {AI_LAB.paragraphs.map((paragraph, i) => (
                   <RevealText key={paragraph} delay={i * 0.1}>

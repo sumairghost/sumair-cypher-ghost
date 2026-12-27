@@ -25,7 +25,7 @@ export function AgentCypher() {
   const hasLink = Boolean(AGENT_CYPHER.url);
 
   return (
-    <section id="projects" className="relative py-24 md:py-36">
+    <section id="projects" className="relative py-16 md:py-36">
       <div className="container-editorial">
         <motion.div
           initial={{ opacity: 0 }}
@@ -60,7 +60,7 @@ export function AgentCypher() {
             className="absolute inset-0 bg-gradient-to-r from-espresso/80 via-espresso/30 to-transparent"
           />
 
-          <div className="relative grid gap-14 p-7 md:p-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:p-16">
+          <div className="relative grid gap-10 p-6 sm:p-7 md:p-12 lg:gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:p-16">
             <div>
               <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
                 <span className="label-caps-sm text-brass-2">{AGENT_CYPHER.category}</span>
@@ -71,14 +71,14 @@ export function AgentCypher() {
               <HeadingReveal
                 as="h2"
                 text={AGENT_CYPHER.title}
-                className="mt-8 font-display text-[2.9rem] font-medium leading-[1.0] tracking-[0.03em] text-ivory sm:text-6xl lg:text-[4.4rem]"
+                className="mt-8 font-display text-[clamp(2.4rem,11vw,2.9rem)] font-medium leading-[1.0] tracking-[0.03em] text-ivory sm:text-6xl lg:text-[4.4rem]"
               />
 
               <p className="mt-9 max-w-xl text-[15px] leading-[1.95] text-stone">
                 {AGENT_CYPHER.description}
               </p>
 
-              <div className="mt-11 flex flex-wrap items-center gap-6">
+              <div className="mt-11 flex flex-wrap items-center gap-x-6 gap-y-4">
                 {hasLink ? (
                   <Magnetic>
                     <ButtonLink

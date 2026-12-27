@@ -59,9 +59,9 @@
   /* type */
   --color-ivory: #eae2ce;      /* primary text */
   --color-parchment: #d5cab2;  /* bright secondary / italics */
-  --color-stone: #a1957d;      /* body secondary */
-  --color-taupe: #7a7060;      /* muted */
-  --color-faint: #544c3d;      /* faintest readable */
+  --color-stone: #b3a78d;      /* body secondary */
+  --color-taupe: #968b76;      /* muted */
+  --color-faint: #7d7260;      /* faintest readable */
 
   /* brass */
   --color-brass: #ab9259;      /* antique muted gold */
@@ -73,8 +73,8 @@
   --color-line-2: #3b3222;     /* hover hairline */
 
   /* auxiliary, desaturated */
-  --color-olive: #8c8563;      /* experimental */
-  --color-clay: #a08a76;       /* in-progress */
+  --color-olive: #a39a74;      /* experimental */
+  --color-clay: #b09a82;       /* in-progress */
 }
 
 /* shadcn token values — the site is permanently dark, warm */
@@ -91,7 +91,7 @@
   --secondary: #1a1510;
   --secondary-foreground: #eae2ce;
   --muted: #1a1510;
-  --muted-foreground: #a1957d;
+  --muted-foreground: #b3a78d;
   --accent: #221b12;
   --accent-foreground: #eae2ce;
   --destructive: #a35a4a;
@@ -126,7 +126,7 @@
   --secondary: #1a1510;
   --secondary-foreground: #eae2ce;
   --muted: #1a1510;
-  --muted-foreground: #a1957d;
+  --muted-foreground: #b3a78d;
   --accent: #221b12;
   --accent-foreground: #eae2ce;
   --destructive: #a35a4a;
@@ -150,6 +150,8 @@
 
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 4.25rem;
+    overflow-x: clip;
     scrollbar-width: thin;
     scrollbar-color: #2b241b #0b0907;
   }
@@ -192,7 +194,7 @@
   }
 
   section[id] {
-    scroll-margin-top: 4.5rem;
+    scroll-margin-top: 4.25rem;
   }
 
   :focus-visible {
@@ -201,12 +203,6 @@
     border-radius: 1px;
   }
 
-  @media (min-width: 1024px) {
-    html.custom-cursor,
-    html.custom-cursor * {
-      cursor: none !important;
-    }
-  }
 }
 
 /* ————————————————————————————————————————————————
@@ -214,15 +210,15 @@
    ———————————————————————————————————————————————— */
 @utility label-caps {
   font-family: var(--font-plex-mono), monospace;
-  font-size: 0.6875rem;
-  letter-spacing: 0.34em;
+  font-size: 0.75rem;
+  letter-spacing: 0.26em;
   text-transform: uppercase;
 }
 
 @utility label-caps-sm {
   font-family: var(--font-plex-mono), monospace;
-  font-size: 0.5625rem;
-  letter-spacing: 0.3em;
+  font-size: 0.6875rem;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
 }
 
@@ -230,7 +226,7 @@
   margin-inline: auto;
   width: 100%;
   max-width: 76rem;
-  padding-inline: 1.5rem;
+  padding-inline: 1.25rem;
   @media (min-width: 640px) {
     padding-inline: 2.5rem;
   }

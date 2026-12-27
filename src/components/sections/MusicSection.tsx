@@ -7,7 +7,7 @@ export function MusicSection() {
     <section
       id="music"
       aria-label="Music"
-      className="relative border-y border-line/60 bg-ink-2 py-24 md:py-36"
+      className="relative border-y border-line/60 bg-ink-2 py-16 md:py-36"
     >
       {/* barely-there light falloff */}
       <div

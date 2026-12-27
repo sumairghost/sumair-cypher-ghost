@@ -11,10 +11,8 @@ import { AgentCypher } from "@/components/sections/AgentCypher";
 import { VisualOps } from "@/components/sections/VisualOps";
 import { AerialTech } from "@/components/sections/AerialTech";
 import { MusicSection } from "@/components/sections/MusicSection";
-import { ProjectDirectory } from "@/components/sections/ProjectDirectory";
 import { CurrentlyBuilding } from "@/components/sections/CurrentlyBuilding";
 import { Approach } from "@/components/sections/Approach";
-import { Future } from "@/components/sections/Future";
 import { Connect } from "@/components/sections/Connect";
 import { SITE, CONNECT } from "@/data/site";
 
@@ -31,7 +29,7 @@ const jsonLd = {
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col bg-ink text-ivory">
+    <div className="flex min-h-svh flex-col overflow-x-clip bg-ink text-ivory">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -49,10 +47,8 @@ export default function Home() {
         <VisualOps />
         <AerialTech />
         <MusicSection />
-        <ProjectDirectory />
         <CurrentlyBuilding />
         <Approach />
-        <Future />
         <Connect />
       </main>
       <Footer />

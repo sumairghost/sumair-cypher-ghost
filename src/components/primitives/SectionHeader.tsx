@@ -40,7 +40,7 @@ export function SectionHeader({
         as="h2"
         text={title}
         className={cn(
-          "mt-7 font-display text-4xl font-medium leading-[1.04] tracking-[0.02em] text-ivory sm:text-5xl md:text-[3.4rem]",
+          "mt-7 font-display text-[2.1rem] font-medium leading-[1.04] tracking-[0.02em] text-ivory sm:text-5xl md:text-[3.4rem]",
           titleClassName
         )}
       />
